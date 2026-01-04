@@ -1,0 +1,37 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Distance Unit Converter</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <h1>Distance Unit Converter</h1>
+
+      <div class="input-group">
+        <label for="valueInput">Enter Value:</label>
+        <input type="number" id="valueInput" placeholder="Enter a number" />
+      </div>
+
+      <div class="input-group">
+        <label for="conversionType">Conversion Type:</label>
+        <select id="conversionType">
+          <option value="km-to-mi">Kilometers to Miles</option>
+          <option value="mi-to-km">Miles to Kilometers</option>
+        </select>
+      </div>
+
+      <button onClick="convert()">Convert</button>
+
+      <div class="result">
+        <p class="result-placeholder">Result will appear here</p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
